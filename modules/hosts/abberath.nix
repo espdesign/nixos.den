@@ -24,6 +24,7 @@
 
       #specific to gaming desktop
       den.aspects.gaming
+      den.aspects.emulation
       den.aspects.nvidia
 
     ];
