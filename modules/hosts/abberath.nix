@@ -11,6 +11,7 @@
       den.provides.hostname
       den.aspects.gnome
       den.aspects.auto-upgrade
+      (den.provides.steam-console "jake")
     ];
     provides.to-users.includes = [
       den.aspects.gui-core

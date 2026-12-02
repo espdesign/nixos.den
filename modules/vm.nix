@@ -47,8 +47,8 @@
         { config, lib, ... }:
         {
           virtualisation.vmVariant = lib.mkIf config.services.displayManager.enable {
-            services.displayManager.autoLogin.enable = true;
-            services.displayManager.autoLogin.user = user.userName;
+            services.displayManager.autoLogin.enable = lib.mkDefault true;
+            services.displayManager.autoLogin.user = lib.mkDefault user.userName;
           };
         };
     };
