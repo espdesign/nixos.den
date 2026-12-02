@@ -38,6 +38,11 @@
           device = "/dev/disk/by-id/ata-WDC_WD10EZEX-60WN4A2_WD-WCC6Y3UFVJ0Y-part1";
           fsType = "ext4";
         };
+
+        systemd.tmpfiles.rules = [
+          "d /mnt/data/roms 0775 espdesign users -"
+          "d /mnt/data/roms/n64 0775 espdesign users -"
+        ];
       };
   };
 }
