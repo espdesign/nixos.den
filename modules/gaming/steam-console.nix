@@ -14,8 +14,10 @@
     };
 
     provides.${userName}.homeManager =
-      { lib, ... }:
+      { lib, pkgs, ... }:
       {
+        home.packages = [ pkgs.gnomeExtensions.no-overview ];
+
         xdg.configFile."autostart/steam-bigpicture.desktop".text = ''
           [Desktop Entry]
           Type=Application
@@ -28,10 +30,14 @@
           X-GNOME-Autostart-enabled=true
         '';
 
-        # Couch/TV-friendly GNOME power & lock settings
+        # Couch/TV-friendly GNOME power, lock, and startup overview settings
         dconf = {
           enable = true;
           settings = {
+            "org/gnome/shell" = {
+              disable-user-extensions = false;
+              enabled-extensions = [ "no-overview@fthx" ];
+            };
             "org/gnome/desktop/session" = {
               idle-delay = lib.hm.gvariant.mkUint32 0;
             };
