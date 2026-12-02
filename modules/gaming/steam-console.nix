@@ -16,12 +16,12 @@
     provides.${userName}.homeManager =
       { lib, ... }:
       {
-        xdg.configFile."autostart/steam-gamepadui.desktop".text = ''
+        xdg.configFile."autostart/steam-bigpicture.desktop".text = ''
           [Desktop Entry]
           Type=Application
           Name=Steam Big Picture
-          Comment=Start Steam in Gamepad UI (SteamOS-like) mode
-          Exec=steam -gamepadui
+          Comment=Start Steam in fullscreen Big Picture mode
+          Exec=steam -bigpicture
           Icon=steam
           Terminal=false
           Categories=Game;
