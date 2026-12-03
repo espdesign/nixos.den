@@ -10,6 +10,7 @@
     includes = [
       den.provides.hostname
       den.aspects.gnome
+      den.aspects.steam
 
     ];
     provides.to-users.includes = [

@@ -2,22 +2,14 @@
 {
   den.aspects.gaming = {
     includes = [
-      (den.provides.unfree [
-        "steam"
-        "steam-unwrapped"
-      ])
+      den.aspects.steam
     ];
 
     nixos =
-      { pkgs, ... }:
+      { ... }:
       {
         # --- Steam configuration ---
-        programs.steam = {
-          enable = true;
-          remotePlay.openFirewall = true;
-          dedicatedServer.openFirewall = true;
-          localNetworkGameTransfers.openFirewall = true;
-        };
+        programs.steam.dedicatedServer.openFirewall = true;
 
         # --- GameMode ---
         programs.gamemode.enable = true;
