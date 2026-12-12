@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796946668,
-        "narHash": "sha256-cylG5TJz08g2JGpbp24jJbT9Z1vaVANeJnDgpABn3VQ=",
+        "lastModified": 1797034662,
+        "narHash": "sha256-NCbifbDFrdXg3bO0JOfzC81J3qr1I8Z18gbXR/qvILs=",
         "owner": "jacopone",
         "repo": "antigravity-nix",
-        "rev": "fc6cb552ab87906ad3b85581076a455c7199dee5",
+        "rev": "50c80ee78a7725555ed496cd00c1bf8fb3ffa2eb",
         "type": "github"
       },
       "original": {
@@ -23,11 +23,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796967191,
-        "narHash": "sha256-H4BaikmDCUF7RIGjeP88sNuxS3vepFL3RQc3ush2th8=",
+        "lastModified": 1797034645,
+        "narHash": "sha256-FBbSyovfK502dhMopVKuovVvBzrIdXjMExUtYCHjHN4=",
         "owner": "denful",
         "repo": "den",
-        "rev": "77802391d488bf01bf36b1710ac7f62fc180e476",
+        "rev": "4b2873aea8d4fa141875275ebb718f1d9bfc9db7",
         "type": "github"
       },
       "original": {
@@ -81,11 +81,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796790674,
-        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+        "lastModified": 1797038586,
+        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
         "type": "github"
       },
       "original": {
@@ -143,11 +143,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1796739320,
-        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
+        "lastModified": 1796878850,
+        "narHash": "sha256-TlmpqH6o1ciXoNPdBIHY8RT2AiH9EOpE5wBr7PCz4eI=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
+        "rev": "aa994752b26810444f71141fd14eb427c0748824",
         "type": "github"
       },
       "original": {
@@ -164,11 +164,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796971045,
-        "narHash": "sha256-Nn40PLZfaEIJ6rHNsg+n3OUkAKs2aqCRzMW1P14UdWA=",
+        "lastModified": 1797037846,
+        "narHash": "sha256-MJHBIn5v+ZG2OcR5kYOG7AIuHg0Z7bczPqy8VifToGA=",
         "owner": "Fission-AI",
         "repo": "OpenSpec",
-        "rev": "e6dd0c847fca55c3569f7c95a814fc7933ea4c0d",
+        "rev": "051247716d725b5752d00274990cdafc6e5d6322",
         "type": "github"
       },
       "original": {
