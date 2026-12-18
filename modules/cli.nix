@@ -57,13 +57,13 @@
               ll = "eza -l --icons --git -a";
               lt = "eza --tree --level=2 --icons";
               # 3. Nix Shortcuts
-              nrb = "sudo nixos-rebuild build --flake .";
-              nrs = "sudo nixos-rebuild switch --flake .";
+              nrb = "nh os build .";
+              nrs = "nh os switch .";
               # 'flake check' is great before rebuilding
               nfc = "nix flake check";
               code = "codium";
               nix-edit = "code ~/git/nixos.den";
-              nix-apply = "sudo nixos-rebuild switch --flake ~/git/nixos.den#${host.hostName}";
+              nix-apply = "nh os switch ~/git/nixos.den -H ${host.hostName}";
 
             };
 
