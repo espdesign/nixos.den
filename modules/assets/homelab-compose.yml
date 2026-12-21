@@ -29,7 +29,7 @@ services:
     restart: unless-stopped
 
   jellyfin:
-    image: lscr.io/linuxserver/jellyfin:latest
+    image: ghcr.io/linuxserver/jellyfin:latest
     container_name: jellyfin
     devices:
       - /dev/dri:/dev/dri
@@ -47,7 +47,7 @@ services:
     restart: unless-stopped
 
   sonarr:
-    image: lscr.io/linuxserver/sonarr:latest
+    image: ghcr.io/linuxserver/sonarr:latest
     container_name: sonarr
     network_mode: "service:gluetun"
     environment:
@@ -60,7 +60,7 @@ services:
     restart: unless-stopped
 
   radarr:
-    image: lscr.io/linuxserver/radarr:latest
+    image: ghcr.io/linuxserver/radarr:latest
     container_name: radarr
     network_mode: "service:gluetun"
     environment:
@@ -73,7 +73,7 @@ services:
     restart: unless-stopped
 
   prowlarr:
-    image: lscr.io/linuxserver/prowlarr:latest
+    image: ghcr.io/linuxserver/prowlarr:latest
     container_name: prowlarr
     network_mode: "service:gluetun"
     environment:
@@ -85,7 +85,7 @@ services:
     restart: unless-stopped
     
   qbittorrent:
-    image: lscr.io/linuxserver/qbittorrent:5.2.4
+    image: ghcr.io/linuxserver/qbittorrent:5.2.4
     container_name: qbittorrent
     network_mode: "service:gluetun"
     environment:
@@ -139,7 +139,7 @@ services:
     restart: unless-stopped
 
   swag:
-    image: lscr.io/linuxserver/swag:latest
+    image: ghcr.io/linuxserver/swag:latest
     container_name: swag
     cap_add:
       - NET_ADMIN
